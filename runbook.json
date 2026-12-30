@@ -1,9 +1,9 @@
 {
   "id": "grill-me",
   "name": "Grill me",
-  "description": "Relentless design-tree frontier interviewing (plain and grill-with-docs modes, Matt Pocock v1.3.2) adapted to Infinitary cards with SCR-539 layout and default preferences.",
+  "description": "Run focused plan interviews in plain or docs mode; docs mode can add glossary, map, and decision records to authorized project builds.",
   "author": "You",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "firstmate": "guide.md",
   "firstmateWhen": "when the captain asks to grill them, invokes /grill-me or /grill-with-docs, or wants a plan, decision, or domain model stress-tested.",
   "crew": {
